@@ -5,10 +5,10 @@
 ![Tetris Screenshot](https://i.ytimg.com/vi/y1FIrNbpJOE/maxresdefault.jpg)
 
 ### Collaborators
-* [Pau Amigó](github.com/paxorus68)
-* [Dani García](DaniGarMata)
-* [Sergio Garríguez](github.com/SergioGarriguez)
-* [Kaede Sato](github.com/KelpTheWriter)
+* [Pau Amigó](https://github.com/paxorus68)
+* [Dani García](https://github.com/DaniGarMata)
+* [Sergio Garríguez](https://github.com/SergioGarriguez)
+* [Kaede Sato](https://github.com/KelptheWriter)
 
 ### Index
 1. General analysis
