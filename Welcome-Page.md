@@ -6,7 +6,7 @@
 
 ### Collaborators
 * [Pau Amigó](github.com/paxorus68)
-* [Dani García](github.com/DaniGarMata)
+* [Dani García](DaniGarMata)
 * [Sergio Garríguez](github.com/SergioGarriguez)
 * [Kaede Sato](github.com/KelpTheWriter)
 
