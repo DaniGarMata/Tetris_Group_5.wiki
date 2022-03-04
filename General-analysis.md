@@ -31,7 +31,19 @@ Since Tetris was one of the first falling block puzzle games, it could be argued
 
 ## market positioning
 
+Taking into account that Tetris was like nothing anyone had seen before and the starter of a new subgenra, it is to be expected that the game gained certain popularity arround the globe.
+
+Within 2 years of the game's initial release outside of the soviet union for the Spectrum HoloByte it had sold 150000 copies. But its true success came with the releases for the NES and the Game Boy, with which it came as a bundle, selling over 43 milllion copies making it the best selling game in the world from 1992 until 2013 when Minecraft took that spot. Despite this, and the fact that other games like GTA V have sold more copies, Tetris is still among the best selling games in the world even today having sold more than 100 million paid mobile downloads.
+
+The arcade version of Tetris was also quite popular, especially SEGA's version in Japan and Atari's version in the US.
+
+![tetris SEGA](https://user-images.githubusercontent.com/100155255/156852333-56907f8e-5bf2-4e73-93c4-794355636d9f.jpg)
+
+Tetris is also the game with the greatest amount of official ports setting a [guinness world record](https://www.guinnessworldrecords.com/world-records/most-ported-computer-game/?fb_comment_id=765129846911809_3189155611175875#:~:text=The%20most%2Dported%20videogame%20is,at%20least%2070%20unique%20systems.) with 70 ports to different systems, in case that unofficial ports are included in the count, that game would be Doom. Speaking of awards, Tetris also won the gold medal of Zzap!64 (a computer game magazine that treated about computers like  the Commodore 64) and the Sinclair User SU classic.
+
 # Technical profile
+
+
 
 # history of the game
 
