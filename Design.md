@@ -10,7 +10,9 @@ The game is divided into several rounds, the objective of which is to clear a ce
 
 The gameplay is bounded in a 10x20 tile grid, or playfield, outside of which blocks can't be moved, placed, or appear.
 
-When a row is filled, those blocks will disappear and the ones above it will move down. Game over is achieved when one of the tetrominos reaches the top of the screen and can't fall.
+When a row is filled, those blocks will disappear and the ones above it will move down. Game over is achieved when the stack reaches the top of the screen and blocks can't fall.
+
+In singleplayer mode, stats appear on the right of the screen, showing several colored bars which grow as tetrominos of that color are used.
 
 In multiplayer mode, the stats screen is replaced by another playfield, and players compete to complete levels as fast as they can.
 
