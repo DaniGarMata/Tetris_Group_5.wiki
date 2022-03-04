@@ -73,4 +73,3 @@ All high scores are centered in a background of Tetris blocks similar to that of
 All credits needed are displayed inside a border of blocks.
 
 # Spritesheet
-`To do: Add the spritesheet`
