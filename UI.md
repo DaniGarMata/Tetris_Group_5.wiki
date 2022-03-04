@@ -1,5 +1,4 @@
 # Workflow of menus
-`To do: Write this`
 ## Initial screen
 When initializing the game an introduction plays where the screen shows the title and a landscape with a castle surrounded by Tetris blocks that transitions from day to night.
 
