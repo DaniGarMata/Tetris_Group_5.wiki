@@ -2,7 +2,8 @@
 Being an arcade puzzle game, Tetris features no background storyline, and instead focuses on its gameplay.
 
 ## Gameplay
-`maybe this should be re-ordered`
+`maybe this should be re-ordered
+to do: level analysis`
 
 The objective of the game is to stack several falling blocks to fill horizontal lines in order to eliminate them.
 
