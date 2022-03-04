@@ -3,6 +3,7 @@ Being an arcade puzzle game, Tetris features no background storyline, and instea
 
 ## Gameplay
 `maybe this should be re-ordered`
+
 The objective of the game is to stack several falling blocks to fill horizontal lines in order to eliminate them.
 
 The blocks, also called _tetrominos_, are each made out of four square blocks, and come in seven different varieties, each with its own color: the red I block, the blue O block, the green T block, the cyan S block, the orange Z block, the yellow J block, and the purple L block. The player is able to control one tetromino at a time, with the subsequent one appearing at the top of the screen once the previous one is placed down. They will also be able to rotate the blocks as they are falling, 90º anti-clockwise at a time, and make them fall faster for any amount of time if they so choose. The blocks fall at a uniform speed that will get faster as the player progresses through the game.
