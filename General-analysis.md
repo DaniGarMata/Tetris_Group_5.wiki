@@ -38,9 +38,9 @@ The arcade version of Tetris was also quite popular, especially SEGA's version i
 
 Tetris is also the game with the greatest amount of official ports setting a [guinness world record](https://www.guinnessworldrecords.com/world-records/most-ported-computer-game/?fb_comment_id=765129846911809_3189155611175875#:~:text=The%20most%2Dported%20videogame%20is,at%20least%2070%20unique%20systems.) with 70 ports to different systems, in case that unofficial ports are included in the count, that game would be Doom. Speaking of awards, Tetris also won the gold medal of Zzap!64 (a computer game magazine that treated about computers like  the Commodore 64) and the Sinclair User SU classic.
 
-# Technical profile
+## Technical profile
 
 
 
-# History of the game
+## History of the game
 
