@@ -7,13 +7,14 @@ to do: level analysis`
 
 The objective of the game is to stack several falling blocks to fill horizontal lines in order to eliminate them.
 
-The blocks, also called _tetrominos_, are each made out of four square blocks, and come in seven different varieties, each with its own color: the red I block, the blue O block, the green T block, the cyan S block, the orange Z block, the yellow J block, and the purple L block. The player is able to control one tetromino at a time, with the subsequent one appearing at the top of the screen once the previous one is placed down. They will also be able to rotate the blocks as they are falling, 90º anti-clockwise at a time, and make them fall faster for any amount of time if they so choose. The blocks fall at a uniform speed that will get faster as the player progresses through the game.
+The blocks, also called _tetrominos_, are each made out of four square blocks, and come in seven different shapes, each with its own color: the red I block, the blue O block, the green T block, the cyan S block, the orange Z block, the yellow J block, and the purple L block. The player is able to control one tetromino at a time, with the subsequent one appearing at the top of the screen once the previous one is placed down. They will also be able to rotate the blocks as they are falling, 90º anti-clockwise at a time, and make them fall faster for any amount of time if they so choose. The blocks fall at a uniform speed that gets faster as the player progresses through the game.
 
-The game is divided into several rounds, the objective of which is to clear a certain amount of rows. As the player clears more rounds, this number will increase, or a new gimmick will be introduced. These gimmicks include: a starting formation of blocks, single-tile blocks appearing on top of the stack each time a certain number of tetrominos are placed down without a line being cleared, and the stack moving upwards whenever a certain amount of tetriminos are placed down. When a round is cleared, all blocks are removed, and the next round will start.
 
-The gameplay is bounded in a 10x20 tile grid, or playfield, outside of which blocks can't be moved, placed, or appear. If a block can't rotate because of a wall, it will be pushed away from it, and if it can't rotate at all, it won't.
+The game is divided into several rounds, the objective of which is to clear a certain number of rows. As the player clears more rounds, this number will increase, or a new gimmick will be introduced. These gimmicks include: a starting formation of blocks, single-tile blocks appearing on top of the stack each time a certain amount of tetrominos are placed down without a line being cleared, and the stack moving upwards whenever a certain amount of tetriminos are placed down. When a round is cleared, all blocks are removed, and the next round will start.
 
-When a row is filled, those blocks will disappear and the ones above it will move down. Game over is achieved when the stack reaches the top of the screen and blocks can't fall.
+The gameplay is bounded in a 10x20 tile grid, or playfield, outside of which blocks can't be moved, placed, or appear. If a block can't rotate because of a wall, it will be pushed away from it, and if it can't rotate at all, it will keep its position.
+
+
 
 In singleplayer mode, stats appear on the right of the screen, showing several colored bars which grow as tetrominos of that color are used.
 
