@@ -6,7 +6,7 @@ The objective of the game is to stack several falling blocks to fill horizontal 
 
 The blocks, also called _tetrominos_, are each made out of four square blocks, and come in seven different shapes, each with its own color: the red I block, the blue O block, the green T block, the cyan S block, the orange Z block, the yellow J block, and the purple L block. The player is able to control one tetromino at a time, with the subsequent one appearing at the top of the screen once the previous one is placed down. They will also be able to rotate the blocks as they are falling, 90º anti-clockwise at a time, and make them fall faster for any amount of time if they so choose. The blocks fall at a uniform speed that gets faster as the player progresses through the game.
 
-When a row is filled, those blocks will disappear and the ones above it will move down. Game over is achieved when the stack reaches the top of the screen and blocks can't fall.
+When a row is filled, those blocks will disappear and the ones above it will move down. Game over is achieved when the stack reaches the top of the screen and blocks can't fall. When that happens, the player is able to insert a coin to continue playing.
 
 The gameplay is bounded in a 10x20 tile grid, or playfield, outside of which blocks can't be moved, placed, or appear. If a block can't rotate because of a wall, it will be pushed away from it, and if it can't rotate at all, it will keep its position.
 
@@ -65,4 +65,4 @@ Round|Rows required|Gimmick|Specifications
 After round 27, the number of rows needed to clear a round and the gimmicks loop through rounds 16-27's.
 
 ## Controls
-The player is able to enter a coin by pressing the space bar, move the tetrominos left and right using the left and right arrows, make them fall faster using the down arrow, and rotate them using the Z key. Blocks can't be moved upwards.
+The player is able to insert a coin by pressing the space bar, move the tetrominos left and right using the left and right arrows, make them fall faster using the down arrow, and rotate them using the Z key. Blocks can't be moved upwards. The player is also able to navigate through menus with the arrow keys, and select an option with the Z key.
