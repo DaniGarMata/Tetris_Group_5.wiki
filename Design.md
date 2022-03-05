@@ -2,25 +2,25 @@
 Being an arcade puzzle game, Tetris features no background storyline, and instead focuses on its gameplay.
 
 ## Gameplay
-`maybe this should be re-ordered
-to do: level analysis`
+`to do: level analysis`
 
 The objective of the game is to stack several falling blocks to fill horizontal lines in order to eliminate them.
 
 The blocks, also called _tetrominos_, are each made out of four square blocks, and come in seven different shapes, each with its own color: the red I block, the blue O block, the green T block, the cyan S block, the orange Z block, the yellow J block, and the purple L block. The player is able to control one tetromino at a time, with the subsequent one appearing at the top of the screen once the previous one is placed down. They will also be able to rotate the blocks as they are falling, 90º anti-clockwise at a time, and make them fall faster for any amount of time if they so choose. The blocks fall at a uniform speed that gets faster as the player progresses through the game.
 
-
-The game is divided into several rounds, the objective of which is to clear a certain number of rows. As the player clears more rounds, this number will increase, or a new gimmick will be introduced. These gimmicks include: a starting formation of blocks, single-tile blocks appearing on top of the stack each time a certain amount of tetrominos are placed down without a line being cleared, and the stack moving upwards whenever a certain amount of tetriminos are placed down. When a round is cleared, all blocks are removed, and the next round will start.
+When a row is filled, those blocks will disappear and the ones above it will move down. Game over is achieved when the stack reaches the top of the screen and blocks can't fall.
 
 The gameplay is bounded in a 10x20 tile grid, or playfield, outside of which blocks can't be moved, placed, or appear. If a block can't rotate because of a wall, it will be pushed away from it, and if it can't rotate at all, it will keep its position.
 
+![screenshot](https://user-images.githubusercontent.com/99959458/156882154-7356a2ec-77fe-494b-ad3a-a8f527f16f74.png)
 
+The game is divided into several rounds, the objective of which is to clear a certain number of rows. As the player clears more rounds, this number will increase, or a new gimmick will be introduced. These gimmicks include: a starting formation of blocks, single-tile blocks appearing on top of the stack each time a certain amount of tetrominos are placed down without a line being cleared, and the stack moving upwards whenever a certain amount of tetriminos are placed down. When a round is cleared, all blocks are removed, and the next round will start.
 
-In singleplayer mode, stats appear on the right of the screen, showing several colored bars which grow as tetrominos of that color are used.
-
-In multiplayer mode, the stats screen is replaced by another playfield, and players compete to complete levels as fast as they can.
+In singleplayer mode, stats appear on the right of the screen, showing several colored bars which grow as tetrominos of that color are used. In multiplayer mode, the stats screen is replaced by another playfield, and players compete to get a higher score than their opponent.
 
 The game features a scoring system. One main component of it is a rainbow-colored gauge that will fill up as rows are cleared by one stage (or bar) every 4 cleared rows, up to 9 bars. The score will increase each time a tetromino is placed down, following this formula: _s=d(r(r+h))_, where s is the score the player will gain upon dropping the block, d will take the value of 2 if the block is dropped using the fast fall mechanic, or 1 otherwise, r is the number of bars on the rainbow meter, plus 1, and h is the row the tetromino is placed on, minus 1 (if placed on the bottom row, h would be 0). Note that the maximum value of r(r+h) is 250. Every time rows are cleared, the score will increase, depending on the number of rows cleared at a time: 50 for 1 row (single), 150 for 2 rows (double), 400 for 3 rows (triple), and 900 for 4 rows (tetris). Each time a round is cleared, a bonus is added to the score, based on the amount of empty rows above the block stack, following this formula: _p=5n(n+1)_, where p is the number of points the score will go up by, and n is the number of rows. In multiplayer mode, when one of the players clears a round faster than the other, 2000 points will be added to their score.
+
+The game also features a difficulty setting, consisting in it starting at a later round, with a bonus added to the score if the player chooses the harder options: easy gives no bonus, medium adds 20000 points, and hard awards 40000 points.
 
 ## Controls
 The player are able to move the tetrominos left and right using the left and right arrows, make them fall faster using the down arrow, and rotate them using the Z key. Blocks can't be moved upwards.
