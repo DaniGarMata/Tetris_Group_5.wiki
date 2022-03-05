@@ -16,11 +16,46 @@ The game is divided into several rounds, the objective of which is to clear a ce
 
 In singleplayer mode, stats appear on the right of the screen, showing several colored bars which grow as tetrominos of that color are used. In multiplayer mode, the stats screen is replaced by another playfield, and players compete to get a higher score than their opponent.
 
-The game features a scoring system. One main component of it is a rainbow-colored gauge that will fill up as rows are cleared by one stage (or bar) every 4 cleared rows, up to 9 bars. The score will increase each time a tetromino is placed down, following this formula: _s=d(r(r+h))_, where s is the score the player will gain upon dropping the block, d will take the value of 2 if the block is dropped using the fast fall mechanic, or 1 otherwise, r is the number of bars on the rainbow meter, plus 1, and h is the row the tetromino is placed on, minus 1 (if placed on the bottom row, h would be 0). Note that the maximum value of r(r+h) is 250. Every time rows are cleared, the score will increase, depending on the number of rows cleared at a time: 50 for 1 row (single), 150 for 2 rows (double), 400 for 3 rows (triple), and 900 for 4 rows (tetris). Each time a round is cleared, a bonus is added to the score, based on the amount of empty rows above the block stack, following this formula: _p=5n(n+1)_, where p is the number of points the score will go up by, and n is the number of rows. In multiplayer mode, when one of the players clears a round faster than the other, 2000 points will be added to their score.
+The game features a scoring system. One main component of it is a rainbow-colored gauge that will fill up as rows are cleared by one stage (or bar) every 4 cleared rows, up to 9 bars. The score will increase according to these rules:
+* Each time a tetromino is placed down, a bonus will be awarded, following this formula: _s=d(r(r+h))_, where s is the score the player will gain upon dropping the block, d will take the value of 2 if the block is dropped using the fast fall mechanic, or 1 otherwise, r is the number of bars on the rainbow meter, plus 1, and h is the row the tetromino is placed on, minus 1 (if placed on the bottom row, h would be 0). Note that the maximum value of r(r+h) is 250. 
+* Every time rows are cleared, the score will increase, depending on the number of rows cleared at a time: 50 for 1 row (single), 150 for 2 rows (double), 400 for 3 rows (triple), and 900 for 4 rows (tetris).
+* Each time a round is cleared, a bonus is added to the score, based on the amount of empty rows above the block stack, following this formula: _p=5n(n+1)_, where p is the number of points the score will go up by, and n is the number of rows. 
+* In multiplayer mode, when one of the players clears a round faster than the other, 2000 points will be added to their score.
 
-The game also features a difficulty setting, consisting in it starting at a later round, with a bonus added to the score if the player chooses the harder options: easy gives no bonus, medium adds 20000 points, and hard awards 40000 points.
+The game also features a difficulty setting, consisting in it starting at a later round, with a bonus added to the score if the player chooses the harder options: choosing _easy_ gives no bonus, _medium_ adds 20000 points, and _hard_ awards 40000 points.
 
 ## Level analysis
+As stated previously, the goal of each round is to clear a certain amount of rows.
+Round|Rows required|Gimmick|Specifications
+---|---|---|---
+1|5|No gimmick|Easy mode starting round
+2|10|No gimmick|
+3|12|No gimmick|
+4|10|Starting formation of blocks|Normal mode starting round. Formation: 8-block-tall column on each side of the playfield
+5|13|Starting formation of blocks|Formation: 10 blocks distributed around the bottom of the playfield
+6|16|Starting formation of blocks|Formation: a triangle in the bottom middle of the playfield
+7|12|Single-tiled blocks appear|Hard mode starting round. Frequency: one block per 8 tetrominos
+8|15|Single-tiled blocks appear|Frequency: one block per 5 tetrominos
+9|18|Single-tiled blocks appear|Frequency: one block per 3 tetrominos
+10|12|Stack moves upwards|Frequency: one line per 8 tetrominos
+11|15|Stack moves upwards|Frequency: one line per 6 tetrominos
+12|18|Stack moves upwards|Frequency: one line per 3 tetrominos
+13|12|Starting formation of blocks|Formation: 2 triangles, one on each side
+14|15|Starting formation of blocks|Formation: 6 blocks in a hexagon-like shape
+15|18|Starting formation of blocks|Formation: 4 short diagonal lines
+16|12|Starting formation of blocks|Formation: letters spelling the 1st place high score initials
+17|15|Starting formation of blocks|Formation: letters spelling the 2nd place high score initials
+18|18|Starting formation of blocks|Formation: letters spelling the 3rd place high score initials
+19|12|Single-tiled blocks & block formations|Formation: same as in round 4. Frequency: one block per 8 tetrominos
+20|15|Single-tiled blocks & block formations|Formation: same as in round 5. Frequency: one block per 6 tetrominos
+21|18|Single-tiled blocks & block formations|Formation: same as in round 6. Frequency: one block per 3 tetrominos
+22|12|Stack moves upwards & block formations|Formation: same as in round 4. Frequency: one line per 8 tetrominos
+23|15|Stack moves upwards & block formations|Formation: same as in round 5. Frequency: one line per 6 tetrominos
+24|18|Stack moves upwards & block formations|Formation: same as in round 6. Frequency: one line per 3 tetrominos
+25|12|Single-tiled blocks & stack moves upwards|Frequency: one block and one line per 8 tetrominos
+26|15|Single-tiled blocks & stack moves upwards|Frequency: one block and one line per 6 tetrominos
+27|18|Single-tiled blocks & stack moves upwards|Frequency: one block and one line per 3 tetrominos
+
 
 ## Controls
 The player are able to move the tetrominos left and right using the left and right arrows, make them fall faster using the down arrow, and rotate them using the Z key. Blocks can't be moved upwards.
