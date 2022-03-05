@@ -27,8 +27,10 @@ The game also features a difficulty setting, consisting in it starting at a late
 ## Level analysis
 As stated previously, the goal of each round is to clear a specified amount of rows. The speed in which blocks fall increases as the game goes on. In addition, some rounds have a gimmick that acts as an obstacle for the player:
 * Starting formation of blocks: the round begins with a set configuration of blocks that players need to work around.
-* Single-tiled blocks appear: after a number of tetrominos have been placed, a 1x1 grey block will appear directly on top of the stack, at a random position. Clearing a line will reset the counter for this number.
+* Single-tiled blocks appear: after a number of tetrominos have been placed, a 1x1 grey block will appear directly on top of the stack, at the left-most or second left-most position. Clearing a line will reset the counter for this number.
 * Stack moves upwards: each time an amount of tetrominos have been placed down, an empty line will appear below the stack, and everything else will be moved up by one row.
+
+![image](https://user-images.githubusercontent.com/99959458/156891012-54935bb7-77d2-4ce8-87a2-5b8494dc3ae5.png)
 
 Round|Rows required|Gimmick|Specifications
 ---|---|---|---
