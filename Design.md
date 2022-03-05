@@ -25,7 +25,11 @@ The game features a scoring system. One main component of it is a rainbow-colore
 The game also features a difficulty setting, consisting in it starting at a later round, with a bonus added to the score if the player chooses the harder options: choosing _easy_ gives no bonus, _medium_ adds 20000 points, and _hard_ awards 40000 points.
 
 ## Level analysis
-As stated previously, the goal of each round is to clear a certain amount of rows.
+As stated previously, the goal of each round is to clear a specified amount of rows. The speed in which blocks fall increases as the game goes on. In addition, some rounds have a gimmick that acts as an obstacle for the player:
+* Starting formation of blocks: the round begins with a set configuration of blocks that players need to work around.
+* Single-tiled blocks appear: after a number of tetrominos have been placed, a 1x1 grey block will appear directly on top of the stack, at a random position. Clearing a line will reset the counter for this number.
+* Stack moves upwards: each time an amount of tetrominos have been placed down, an empty line will appear below the stack, and everything else will be moved up by one row.
+
 Round|Rows required|Gimmick|Specifications
 ---|---|---|---
 1|5|No gimmick|Easy mode starting round
@@ -56,6 +60,7 @@ Round|Rows required|Gimmick|Specifications
 26|15|Single-tiled blocks & stack moves upwards|Frequency: one block and one line per 6 tetrominos
 27|18|Single-tiled blocks & stack moves upwards|Frequency: one block and one line per 3 tetrominos
 
+After round 27, the number of rows needed to clear a round and the gimmicks loop through rounds 16-27's.
 
 ## Controls
 The player are able to move the tetrominos left and right using the left and right arrows, make them fall faster using the down arrow, and rotate them using the Z key. Blocks can't be moved upwards.
