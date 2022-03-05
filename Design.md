@@ -65,4 +65,4 @@ Round|Rows required|Gimmick|Specifications
 After round 27, the number of rows needed to clear a round and the gimmicks loop through rounds 16-27's.
 
 ## Controls
-The player are able to move the tetrominos left and right using the left and right arrows, make them fall faster using the down arrow, and rotate them using the Z key. Blocks can't be moved upwards.
+The player is able to enter a coin by pressing the space bar, move the tetrominos left and right using the left and right arrows, make them fall faster using the down arrow, and rotate them using the Z key. Blocks can't be moved upwards.
