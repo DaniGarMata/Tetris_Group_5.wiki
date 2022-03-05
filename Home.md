@@ -12,13 +12,13 @@ Welcome to the Tetris_Group_5 wiki!
 * [Kaede Sato](https://github.com/KelptheWriter)
 
 ## Index
-`to do: add links to each of these`
+`to do: add links to each of these. i can't make the sub-topics look right`
 1. General analysis
- 1.1. Genre
- 1.2. Similar games
- 1.3. Market positioning
- 1.4. Technical profile
- 1.5. History of the game
+1.1. Genre
+1.2. Similar games
+1.3. Market positioning
+1.4. Technical profile
+1.5. History of the game
 2. Design
  2.1. Narrative structure
  2.2. Gameplay
