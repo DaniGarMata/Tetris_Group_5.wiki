@@ -25,7 +25,7 @@
 
    3.1. [Workflow of menus](https://github.com/DaniGarMata/Tetris_Group_5/wiki/UI#Workflow-of-menus)
 
-   3.2. [HUD analysis](https://github.com/DaniGarMata/Tetris_Group_5/wiki/UI#HUD-analysis)
+   3.2. [HUD Analysis](https://github.com/DaniGarMata/Tetris_Group_5/wiki/UI#HUD-Analysis)
 
    3.3. [Spritesheet](https://github.com/DaniGarMata/Tetris_Group_5/wiki/UI#Spritesheet)
 
