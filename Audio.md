@@ -1,7 +1,7 @@
 ## Music
 Track|When it plays|Screenshot|Link
 ---|---|---|---
-Loginska|Every 4 rounds starting from round 1, in normal gameplay|<img src="https://user-images.githubusercontent.com/99959458/156899272-cf78dbd6-0891-46ea-aff6-5975c54dfbdd.png" alt="screenshot" width="300"/>|https://github.com/DaniGarMata/Tetris_Group_5/blob/main/Tetris%20(Atari)%20OST/02-Loginska.ogg
+Loginska|Every 4 rounds starting from round 1, in normal gameplay|<img src="https://user-images.githubusercontent.com/99959458/156899272-cf78dbd6-0891-46ea-aff6-5975c54dfbdd.png" alt="screenshot" width="1000"/>|https://github.com/DaniGarMata/Tetris_Group_5/blob/main/Tetris%20(Atari)%20OST/02-Loginska.ogg
 Bradinsky|Every 4 rounds starting from round 2, in normal gameplay|<img src="https://user-images.githubusercontent.com/99959458/156899320-38a04152-b0f1-4fbf-80ec-67dde8c862a4.png" alt="screenshot" width="300"/>|https://github.com/DaniGarMata/Tetris_Group_5/blob/main/Tetris%20(Atari)%20OST/04-Bradinsky.ogg
 Kalinka|Every 4 rounds starting from round 3, in normal gameplay |<img src="https://user-images.githubusercontent.com/99959458/156899337-f511c180-5d68-43a0-9a71-563b64f533b2.png" alt="screenshot" width="300"/>|https://github.com/DaniGarMata/Tetris_Group_5/blob/main/Tetris%20(Atari)%20OST/06-Kalinka.ogg
 Troika|Every 4 rounds starting from round 4, in normal gameplay|<img src="https://user-images.githubusercontent.com/99959458/156899362-bad71cfc-c636-41e4-b6db-14d1c615fee7.png" alt="screenshot" width="300"/>|https://github.com/DaniGarMata/Tetris_Group_5/blob/main/Tetris%20(Atari)%20OST/08-Troika.ogg
