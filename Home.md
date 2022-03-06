@@ -36,6 +36,12 @@ Welcome to the Tetris_Group_5 wiki!
 
 3. [UI](https://github.com/DaniGarMata/Tetris_Group_5/wiki/UI)
 
+   3.1. [Workflow of menus](https://github.com/DaniGarMata/Tetris_Group_5/wiki/UI#Workflow-of-menus)
+
+   3.2. [HUD-Analysis](https://github.com/DaniGarMata/Tetris_Group_5/wiki/UI#HUD-Analysis)
+
+   3.3. [Spritesheet](https://github.com/DaniGarMata/Tetris_Group_5/wiki/UI#Spritesheet)
+
 4. [Audio](https://github.com/DaniGarMata/Tetris_Group_5/wiki/Audio)
 
    4.1. [Music](https://github.com/DaniGarMata/Tetris_Group_5/wiki/Audio#music)
