@@ -35,4 +35,10 @@
 
    4.2. [SFX](https://github.com/DaniGarMata/Tetris_Group_5/wiki/Audio#sfx)
 
-5. Art
+5. [Art](https://github.com/DaniGarMata/Tetris_Group_5/wiki/Art)
+
+   5.1. [Mood analysis](https://github.com/DaniGarMata/Tetris_Group_5/wiki/Art#mood-analysis)
+
+   5.2. [Sprites](https://github.com/DaniGarMata/Tetris_Group_5/wiki/Art#sprites)
+
+   5.3. [Level art](https://github.com/DaniGarMata/Tetris_Group_5/wiki/Art#level-art)
