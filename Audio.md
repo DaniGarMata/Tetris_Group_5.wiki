@@ -4,7 +4,7 @@ Track|When it plays|Screenshot
 Loginska|Every 4 rounds starting from round 1, in normal gameplay|<img src="https://user-images.githubusercontent.com/99959458/156899272-cf78dbd6-0891-46ea-aff6-5975c54dfbdd.png" alt="screenshot" width="300"/>
 Bradinsky|Every 4 rounds starting from round 2, in normal gameplay|<img src="https://user-images.githubusercontent.com/99959458/156899320-38a04152-b0f1-4fbf-80ec-67dde8c862a4.png" alt="screenshot" width="300"/>
 Kalinka|Every 4 rounds starting from round 3, in normal gameplay |<img src="https://user-images.githubusercontent.com/99959458/156899337-f511c180-5d68-43a0-9a71-563b64f533b2.png" alt="screenshot" width="300"/>
-Troika|Every 4 rounds starting from round 4|<img src="https://user-images.githubusercontent.com/99959458/156899362-bad71cfc-c636-41e4-b6db-14d1c615fee7.png" alt="screenshot" width="300"/>
+Troika|Every 4 rounds starting from round 4, in normal gameplay|<img src="https://user-images.githubusercontent.com/99959458/156899362-bad71cfc-c636-41e4-b6db-14d1c615fee7.png" alt="screenshot" width="300"/>
 Round clear|When a round is cleared|<img src="https://user-images.githubusercontent.com/99959458/156899387-2b965199-b461-405d-a60c-82fe9acb4096.png" alt="screenshot" width="300"/>
 Stage start|Every 3 rounds starting from round 4, before the round starts|<img src="https://user-images.githubusercontent.com/99959458/156899421-8933c8e5-4fcc-4405-9b0a-8e09d59b28b4.png" alt="screenshot" width="300"/>
 Stage clear 1|Every 9 rounds starting from round 3, when the round is cleared and after the "round clear" music|<img src="https://user-images.githubusercontent.com/99959458/156899463-03415edd-c2e8-409a-9313-becd7fdbf0c3.png" alt="screenshot" width="300"/>
