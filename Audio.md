@@ -1,6 +1,6 @@
 ## Music
-Track|When it plays|Screenshot
----|---|---
+Track|When it plays|Screenshot|Link
+---|---|---|---
 Loginska|Every 4 rounds starting from round 1, in normal gameplay|<img src="https://user-images.githubusercontent.com/99959458/156899272-cf78dbd6-0891-46ea-aff6-5975c54dfbdd.png" alt="screenshot" width="300"/>
 Bradinsky|Every 4 rounds starting from round 2, in normal gameplay|<img src="https://user-images.githubusercontent.com/99959458/156899320-38a04152-b0f1-4fbf-80ec-67dde8c862a4.png" alt="screenshot" width="300"/>
 Kalinka|Every 4 rounds starting from round 3, in normal gameplay |<img src="https://user-images.githubusercontent.com/99959458/156899337-f511c180-5d68-43a0-9a71-563b64f533b2.png" alt="screenshot" width="300"/>
@@ -16,9 +16,9 @@ Hopak||
 Pokey||
 
 ## SFX
-Sound effect|When it plays
----|---
-Credit|When the player inserts a coin
+Sound effect|When it plays|Link
+---|---|---
+Credit|When the player inserts a coin|
 Menu navigation|When the player moves through options in a menu
 Select|When the player selects the difficulty setting
 Tetromino drop|When a tetromino is placed
