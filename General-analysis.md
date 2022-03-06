@@ -60,7 +60,7 @@ Atari's arcade Tetris was available in both upright and cocktail arcade cabinets
 
 * For the storage of the high scores it used an EEROM (elictrically erasable read-only memory)
 
-* The monitor had an horizontal orientation with a standard resolution, which means that it has a scan frequency of 115.72 KHz and a period of 63.6 µSec, an active video of 46.9 µSec with a delay of 11.9 µSec, a sync pulse of 4.7 µSec, a scan line of 456 pixels and a resolution of 336 pixels. It worked with colored CRT (cathode ray tubes) that display images on a phosphorescent screen using electron beams.
+* The monitor had an horizontal orientation with a standard resolution, which means that it has a scan frequency of 115.72 KHz and a period of 63.6 µSec, an active video of 46.9 µSec with a delay of 11.9 µSec, a sync pulse of 4.7 µSec, a scan line of 456 pixels, a video resolution of 336x240 pixels. It worked with colored CRT (cathode ray tubes) that displayed images on a phosphorescent screen using electron beams.
 
 * The machine needs a power suply of +5 VDC ± 0.25V at 2.0 amps or +12 VDC ± 0.5V at 1.0 amp and a three-conductor with ground power cord. The game uses less than teh 5V that other arcade games required, which means that the power suply should have a regulation of 1 amp to not damage the printed-circuit board.
 
