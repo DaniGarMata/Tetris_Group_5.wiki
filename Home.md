@@ -48,7 +48,7 @@ Welcome to the Tetris_Group_5 wiki!
 
    4.2. [SFX](https://github.com/DaniGarMata/Tetris_Group_5/wiki/Audio#sfx)
 
-5. Art
+5. [Art](https://github.com/DaniGarMata/Tetris_Group_5/wiki/Art)
 
    5.1. [Mood analysis](https://github.com/DaniGarMata/Tetris_Group_5/wiki/Art#mood-analysis)
 
