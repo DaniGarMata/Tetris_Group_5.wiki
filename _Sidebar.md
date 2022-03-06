@@ -1,3 +1,4 @@
+[Home](https://github.com/DaniGarMata/Tetris_Group_5/wiki/Home)
 1. [General analysis](https://github.com/DaniGarMata/Tetris_Group_5/wiki/General-analysis)
 
    1.1. [Genre](https://github.com/DaniGarMata/Tetris_Group_5/wiki/General-analysis#genre)
