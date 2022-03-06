@@ -16,7 +16,7 @@ Great Score|When the player is asked to enter their initals|<img src="https://us
 ## SFX
 Sound effect|When it plays|Link
 ---|---|---
-Credit|When the player inserts a coin|
+Credit|When the player inserts a coin|https://github.com/DaniGarMata/Tetris_Group_5/blob/main/01%20Credit.wav
 Menu navigation|When the player moves through options in a menu
 Select|When the player selects the difficulty setting
 Tetromino drop|When a tetromino is placed
