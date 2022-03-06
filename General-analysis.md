@@ -54,7 +54,7 @@ Atari's arcade Tetris was available in both upright and cocktail arcade cabinets
 
 ![6502 processor](https://user-images.githubusercontent.com/100155255/156882658-fd9a3287-e698-4d0b-b40b-1f6143750726.jpg)
 
-* The sound system that the game used were 2 Atari Pokey sound chips, which were used in many of Atari's arcade games during the 80s and were capable of producing up to 4 voices. They were designed by Atari for their 8-bit famly of home computers.
+* The sound system that the game used were 2 Atari PoKEY (Pot Keyboard Integrated Circuit) sound chips, which were used in many of Atari's arcade games during the 80s and were capable of producing up to 4 voices. They were designed by Atari for their 8-bit famly of home computers.
 
 ![poky chip](https://user-images.githubusercontent.com/100155255/156883119-e4efe072-ff48-4659-b8eb-4028c6dffad3.jpg)
 
