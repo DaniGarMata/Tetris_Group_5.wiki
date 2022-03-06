@@ -12,7 +12,6 @@ Welcome to the Tetris_Group_5 wiki!
 * [Kaede Sato](https://github.com/KelptheWriter)
 
 ## Index
-`to do: add links to each of these. i can't make the sub-topics look right`
 1. [General analysis](https://github.com/DaniGarMata/Tetris_Group_5/wiki/General-analysis)
 
    1.1. [Genre](https://github.com/DaniGarMata/Tetris_Group_5/wiki/General-analysis#genre)
