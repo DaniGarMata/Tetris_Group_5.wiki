@@ -1,6 +1,6 @@
 ## Music
-Track|When it plays|Screenshot|Link
----|---|---|---
+Track|When it plays|Screenshot
+---|---|---
 Loginska|Every 4 rounds starting from round 1, in normal gameplay|<img src="https://user-images.githubusercontent.com/99959458/156899272-cf78dbd6-0891-46ea-aff6-5975c54dfbdd.png" alt="screenshot" width="300"/>
 Bradinsky|Every 4 rounds starting from round 2, in normal gameplay|<img src="https://user-images.githubusercontent.com/99959458/156899320-38a04152-b0f1-4fbf-80ec-67dde8c862a4.png" alt="screenshot" width="300"/>
 Kalinka|Every 4 rounds starting from round 3, in normal gameplay |<img src="https://user-images.githubusercontent.com/99959458/156899337-f511c180-5d68-43a0-9a71-563b64f533b2.png" alt="screenshot" width="300"/>
@@ -12,8 +12,8 @@ Hopak (Round 9)|Every 9 rounds starting from round 9, when the round is cleared 
 You did it (Complete)|Every 3 rounds starting from round 4, before the round starts|<img src="https://user-images.githubusercontent.com/99959458/156899421-8933c8e5-4fcc-4405-9b0a-8e09d59b28b4.png" alt="screenshot" width="300"/>
 Game Over|When the player gets a game over|<img src="https://user-images.githubusercontent.com/99959458/156899534-90ed3e53-4419-40ac-ae3e-4059a0fed14a.png" alt="screenshot" width="300"/>
 Great Score|When the player is asked to enter their initals|<img src="https://user-images.githubusercontent.com/99959458/156899554-15ff2f37-6828-4903-8623-69f195c81074.png" alt="screenshot" width="300"/>
-Hopak||
-Pokey||
+
+Link to the OST: 
 
 ## SFX
 Sound effect|When it plays|Link
